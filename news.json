@@ -1,16 +1,22 @@
 {
-  "updated": "2026-11-29T17:41:05.873721+00:00",
+  "updated": "2026-11-29T23:19:45.198431+00:00",
   "items": [
     {
-      "title": "التحالف: الحرب في اليمن قد تنتهي غداً إذا وافقت جماعة الحوثي على خطة السلام الأممية",
-      "link": "https://www.bbc.com/arabic/articles/cvze7wxd652lo?at_medium=RSS&at_campaign=rss",
-      "date": "Sun, 29 Nov 2026 15:44:55 GMT",
+      "title": "رئيس الوزراء الإسباني سانشيز يقر بالهزيمة في الانتخابات",
+      "link": "https://www.bbc.com/arabic/articles/cmp3vqg9641zo?at_medium=RSS&at_campaign=rss",
+      "date": "Sun, 29 Nov 2026 23:12:16 GMT",
       "source": "BBC Arabic"
     },
     {
-      "title": "نسبة مشاركة قياسية في الانتخابات الإسبانية تجاوزت 67 في المئة",
-      "link": "https://www.bbc.com/arabic/articles/cmp3vqg9641zo?at_medium=RSS&at_campaign=rss",
-      "date": "Sun, 29 Nov 2026 17:32:50 GMT",
+      "title": "إسرائيل توافق على نشر قوات استقرار دولية في غزة وتواصل غاراتها على القطاع",
+      "link": "https://www.bbc.com/arabic/articles/ckj05ej1lj6vo?at_medium=RSS&at_campaign=rss",
+      "date": "Sun, 29 Nov 2026 22:01:59 GMT",
+      "source": "BBC Arabic"
+    },
+    {
+      "title": "التحالف يعترض صواريخ ومسيرة أطلقها الحوثيون، ويشترط موافقتهم على خطة سلام أممية لوقف الحرب",
+      "link": "https://www.bbc.com/arabic/articles/cvze7wxd652lo?at_medium=RSS&at_campaign=rss",
+      "date": "Sun, 29 Nov 2026 22:17:00 GMT",
       "source": "BBC Arabic"
     },
     {
@@ -20,15 +26,15 @@
       "source": "BBC Arabic"
     },
     {
-      "title": "نتنياهو وآيزنكوت يقرّان بوجود \"خلافات جوهرية\" عقب انتهاء مباحثاتهما",
-      "link": "https://www.bbc.com/arabic/articles/cwe9krrp88yzo?at_medium=RSS&at_campaign=rss",
-      "date": "Sun, 29 Nov 2026 16:55:43 GMT",
-      "source": "BBC Arabic"
-    },
-    {
       "title": "ماذا نعرف عن القوات الباكستانية التي أُرسلت إلى السعودية؟",
       "link": "https://www.bbc.com/arabic/articles/c5pv9lg4jmzgo?at_medium=RSS&at_campaign=rss",
       "date": "Sun, 29 Nov 2026 12:44:42 GMT",
+      "source": "BBC Arabic"
+    },
+    {
+      "title": "نتنياهو وآيزنكوت يقرّان بوجود \"خلافات جوهرية\" عقب انتهاء مباحثاتهما",
+      "link": "https://www.bbc.com/arabic/articles/cwe9krrp88yzo?at_medium=RSS&at_campaign=rss",
+      "date": "Sun, 29 Nov 2026 16:55:43 GMT",
       "source": "BBC Arabic"
     },
     {
@@ -41,12 +47,6 @@
       "title": "\"تركوني يوماً ونصف اليوم في المطار\": لماذا مُنعت مقررة أممية من دخول كوستاريكا؟",
       "link": "https://www.bbc.com/arabic/articles/cm2klny90vlvo?at_medium=RSS&at_campaign=rss",
       "date": "Sun, 29 Nov 2026 08:25:30 GMT",
-      "source": "BBC Arabic"
-    },
-    {
-      "title": "بيانات أقمار صناعية تُظهر مدى سرعة غرق بعض المدن منها الإسكندرية",
-      "link": "https://www.bbc.com/arabic/articles/crz6q98llq0do?at_medium=RSS&at_campaign=rss",
-      "date": "Sun, 29 Nov 2026 02:01:38 GMT",
       "source": "BBC Arabic"
     },
     {
@@ -74,9 +74,21 @@
       "source": "BBC World"
     },
     {
-      "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
-      "link": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
-      "date": "Sun, 29 Nov 2026 02:00:28 GMT",
+      "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+      "link": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+      "date": "Sun, 29 Nov 2026 17:36:28 GMT",
+      "source": "BBC World"
+    },
+    {
+      "title": "Harry Styles fan injured after falling from balcony at concert",
+      "link": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
+      "date": "Sun, 29 Nov 2026 21:00:57 GMT",
+      "source": "BBC World"
+    },
+    {
+      "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+      "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+      "date": "Sun, 29 Nov 2026 21:25:49 GMT",
       "source": "BBC World"
     },
     {
@@ -86,21 +98,15 @@
       "source": "BBC World"
     },
     {
-      "title": "Bondi Beach shooting hero awarded top bravery honour in Australia",
-      "link": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=RSS&at_campaign=rss",
-      "date": "Sun, 29 Nov 2026 05:44:25 GMT",
-      "source": "BBC World"
-    },
-    {
-      "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-      "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-      "date": "Sat, 28 Nov 2026 16:53:20 GMT",
-      "source": "BBC World"
-    },
-    {
       "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
       "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
       "date": "Sun, 29 Nov 2026 08:54:20 GMT",
+      "source": "BBC Business"
+    },
+    {
+      "title": "'I don't know what I'd do without it': Why shoppers and staff fear losing Poundland",
+      "link": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss",
+      "date": "Sat, 28 Nov 2026 01:12:28 GMT",
       "source": "BBC Business"
     },
     {
@@ -122,27 +128,21 @@
       "source": "BBC Business"
     },
     {
-      "title": "Asia made a big AI bet on Nvidia. What happens now?",
-      "link": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss",
-      "date": "Thu, 26 Nov 2026 23:08:12 GMT",
-      "source": "BBC Business"
-    },
-    {
       "title": "Why is there a shortage of 'wizard' elevator mechanics?",
       "link": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss",
       "date": "Fri, 27 Nov 2026 00:02:19 GMT",
       "source": "BBC Business"
     },
     {
-      "title": "Why solo dining is a rising self-care trend",
-      "link": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
-      "date": "Sun, 29 Nov 2026 14:37:52 GMT",
+      "title": "Asia made a big AI bet on Nvidia. What happens now?",
+      "link": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss",
+      "date": "Thu, 26 Nov 2026 23:08:12 GMT",
       "source": "BBC Business"
     },
     {
-      "title": "Simon Jack: Is Poundland's US owner to blame for its collapse?",
-      "link": "https://www.bbc.co.uk/news/articles/c62klzxvyzyqo?at_medium=RSS&at_campaign=rss",
-      "date": "Thu, 26 Nov 2026 13:40:46 GMT",
+      "title": "Why solo dining is a rising self-care trend",
+      "link": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
+      "date": "Sun, 29 Nov 2026 14:37:52 GMT",
       "source": "BBC Business"
     },
     {
@@ -194,7 +194,7 @@
       "source": "Guardian World"
     },
     {
-      "title": "Thames Water creditors to offer UK government ‘golden share‘ in rescue proposal",
+      "title": "Thames Water creditors to offer UK government ‘golden share’ in rescue proposal",
       "link": "https://www.theguardian.com/business/2026/nov/29/thames-water-creditors-offer-uk-government-golden-share-in-rescue-proposal",
       "date": "Sun, 29 Nov 2026 17:18:09 GMT",
       "source": "Guardian Business"
@@ -218,15 +218,15 @@
       "source": "Guardian Business"
     },
     {
-      "title": "Labour must go further in tackling child poverty, UK voters say",
-      "link": "https://www.theguardian.com/society/2026/nov/29/labour-go-further-child-poverty-uk-voters-say",
-      "date": "Sun, 29 Nov 2026 15:16:13 GMT",
+      "title": "Democrats to question Jensen Huang on what information he gave Alice Huang",
+      "link": "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang",
+      "date": "Sun, 29 Nov 2026 17:48:30 GMT",
       "source": "Guardian Business"
     },
     {
-      "title": "Christmas comes earlier as more Britons order trees and party food in November",
-      "link": "https://www.theguardian.com/business/2026/nov/29/christmas-earlier-order-trees-party-food-november",
-      "date": "Sun, 29 Nov 2026 14:00:12 GMT",
+      "title": "Labour must go further in tackling child poverty, UK voters say",
+      "link": "https://www.theguardian.com/society/2026/nov/29/labour-go-further-child-poverty-uk-voters-say",
+      "date": "Sun, 29 Nov 2026 15:16:13 GMT",
       "source": "Guardian Business"
     },
     {
@@ -236,10 +236,28 @@
       "source": "Guardian Business"
     },
     {
-      "title": "Teachers’ pensions stopped as transfer to new administrator unleashes chaos",
-      "link": "https://www.theguardian.com/money/2026/nov/29/teachers-pensions-stopped-new-administrator-england-wales-scheme-chaos-tata",
-      "date": "Sun, 29 Nov 2026 07:00:02 GMT",
+      "title": "Christmas comes earlier as more Britons order trees and party food in November",
+      "link": "https://www.theguardian.com/business/2026/nov/29/christmas-earlier-order-trees-party-food-november",
+      "date": "Sun, 29 Nov 2026 14:00:12 GMT",
       "source": "Guardian Business"
+    },
+    {
+      "title": "Spain swings to the right, pushing out Sanchez - who stood up to Trump",
+      "link": "https://www.npr.org/2026/11/29/nx-s1-6054932/spain-swings-to-the-right-pushing-out-sanchez-who-stood-up-to-trump",
+      "date": "Sun, 29 Nov 2026 17:23:49 -0500",
+      "source": "NPR World"
+    },
+    {
+      "title": "Communities say race for Congo's cobalt is poisoning their lives",
+      "link": "https://www.npr.org/2026/11/29/nx-s1-6042912-e1/communities-say-race-for-congos-cobalt-is-poisoning-their-lives",
+      "date": "Sun, 29 Nov 2026 17:20:49 -0500",
+      "source": "NPR World"
+    },
+    {
+      "title": "He nearly died fighting for ISIS. Now he's starting a new life back home in America",
+      "link": "https://www.npr.org/2026/11/29/nx-s1-6022397/he-nearly-died-fighting-for-isis-now-hes-starting-a-new-life-back-home-in-america",
+      "date": "Sun, 29 Nov 2026 17:20:43 -0500",
+      "source": "NPR World"
     },
     {
       "title": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
@@ -272,69 +290,51 @@
       "source": "NPR World"
     },
     {
-      "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
-      "link": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
-      "date": "Sat, 28 Nov 2026 06:32:37 -0500",
-      "source": "NPR World"
-    },
-    {
-      "title": "Sudan's lost generation: War is stealing the childhood of millions",
-      "link": "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood",
-      "date": "Fri, 27 Nov 2026 17:54:53 -0500",
-      "source": "NPR World"
-    },
-    {
-      "title": "French cinema star Gérard Depardieu ordered to stand trial for rape and sexual assault",
-      "link": "https://www.npr.org/2026/11/27/nx-s1-6055559/gerard-depardieu-trial-rape-france",
-      "date": "Fri, 27 Nov 2026 06:49:50 -0500",
-      "source": "NPR World"
-    },
-    {
-      "title": "Jerusalem Daily: Netanyahu offers to rotate Israeli premiership",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/jerusalem-daily-netanyahu-offers-to-rotate-israeli-premiership?traffic_source=rss",
-      "date": "Sun, 29 Nov 2026 17:10:25 +0000",
+      "title": "Formula 1 fans say it’s ‘worthwhile spending the money’",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/formula-1-fans-say-its-worthwhile-spending-the?traffic_source=rss",
+      "date": "Sun, 29 Nov 2026 23:08:20 +0000",
       "source": "Al Jazeera"
     },
     {
-      "title": "What voters in Madrid say they want from Spain’s election",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/what-voters-in-madrid-say-they-want-from-spains-election?traffic_source=rss",
-      "date": "Sun, 29 Nov 2026 16:51:23 +0000",
+      "title": "Trump hails Spanish PM Sanchez’s election defeat as ‘great news’",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/trump-hails-spanish-pm-sanchezs-election-defeat-as-great?traffic_source=rss",
+      "date": "Sun, 29 Nov 2026 22:59:53 +0000",
       "source": "Al Jazeera"
     },
     {
-      "title": "Why the families of Mexico’s disappeared search its prisons for answers",
-      "link": "https://www.aljazeera.com/news/longform/2026/11/29/why-the-families-of-mexicos-disappeared-search-its-prisons-for-answers?traffic_source=rss",
-      "date": "Sun, 29 Nov 2026 16:45:48 +0000",
+      "title": "Bukele threatens Haitian gang members if they do not surrender",
+      "link": "https://www.aljazeera.com/news/2026/11/29/bukele-threatens-haitian-gang-members-if-they-do-not-surrender?traffic_source=rss",
+      "date": "Sun, 29 Nov 2026 22:18:21 +0000",
       "source": "Al Jazeera"
     },
     {
-      "title": "Canadian FM: We’re entering this new world in a position of strength",
-      "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/11/29/canadian-fm-were-entering-this-new-world-in-a-position-of-strength?traffic_source=rss",
-      "date": "Sun, 29 Nov 2026 16:04:53 +0000",
+      "title": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
+      "link": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss",
+      "date": "Sun, 29 Nov 2026 21:14:23 +0000",
       "source": "Al Jazeera"
     },
     {
-      "title": "Israeli settlers assault Spanish journalist as troops stand by",
-      "link": "https://www.aljazeera.com/news/2026/11/29/israeli-settlers-assault-spanish-journalist-as-troops-stand-by?traffic_source=rss",
-      "date": "Sun, 29 Nov 2026 15:58:52 +0000",
+      "title": "Egypt football fans pay tribute to victims of road tragedy",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/egypt-football-fans-pay-tribute-to-victims-of-road-tragedy?traffic_source=rss",
+      "date": "Sun, 29 Nov 2026 21:13:20 +0000",
       "source": "Al Jazeera"
     },
     {
-      "title": "Why is India’s main opposition party protesting against Meta?",
-      "link": "https://www.aljazeera.com/news/2026/11/29/why-is-indias-main-opposition-party-protesting-against-meta?traffic_source=rss",
-      "date": "Sun, 29 Nov 2026 15:45:59 +0000",
+      "title": "Can new champion Kimi Antonelli overtake F1 legend Lewis Hamilton?",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/can-new-champion-kimi-antonelli-overtake-f1-legend-lewis-hamilton?traffic_source=rss",
+      "date": "Sun, 29 Nov 2026 20:55:32 +0000",
       "source": "Al Jazeera"
     },
     {
-      "title": "MotoGP champion Marc Marquez bows out with second-place finish at Valencia",
-      "link": "https://www.aljazeera.com/sports/2026/11/29/motogp-champion-marc-marquez-bows-out-with-second-place-finish-at-valencia?traffic_source=rss",
-      "date": "Sun, 29 Nov 2026 15:33:50 +0000",
+      "title": "Gunmen kill 11 coal miners in southwestern Pakistan",
+      "link": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss",
+      "date": "Sun, 29 Nov 2026 20:17:47 +0000",
       "source": "Al Jazeera"
     },
     {
-      "title": "Argentina loses bid to stop Falkland oil drilling",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/argentina-loses-bid-to-stop-falkland-oil-drilling?traffic_source=rss",
-      "date": "Sun, 29 Nov 2026 15:30:13 +0000",
+      "title": "Eisenkot plays down prospect of forming unity government with Netanyahu",
+      "link": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss",
+      "date": "Sun, 29 Nov 2026 20:16:24 +0000",
       "source": "Al Jazeera"
     }
   ]
