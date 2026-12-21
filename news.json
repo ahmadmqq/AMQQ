@@ -1,10 +1,16 @@
 {
-  "updated": "2026-12-20T21:55:41.249126+00:00",
+  "updated": "2026-12-21T00:52:51.070536+00:00",
   "items": [
     {
       "title": "استهداف محطة غاز في جدة، والتحالف يتوعد بـ \"رد حازم\"",
       "link": "https://www.bbc.com/arabic/articles/c30rrwgk4yweo?at_medium=RSS&at_campaign=rss",
       "date": "Sun, 20 Dec 2026 18:27:10 GMT",
+      "source": "BBC Arabic"
+    },
+    {
+      "title": "\"بكتب اسمك يا بلادي\" تفقد مغنّيها، رحيل الفنان اللبناني جوزيف عازار",
+      "link": "https://www.bbc.com/arabic/articles/cmn88768zqjjo?at_medium=RSS&at_campaign=rss",
+      "date": "Sun, 20 Dec 2026 23:58:25 GMT",
       "source": "BBC Arabic"
     },
     {
@@ -44,12 +50,6 @@
       "source": "BBC Arabic"
     },
     {
-      "title": "بين الديمقراطية وحكم \"الرجل القوي\": إلى أين تتجه خيارات الشباب العربي؟",
-      "link": "https://www.bbc.com/arabic/articles/cmx288d7513po?at_medium=RSS&at_campaign=rss",
-      "date": "Sun, 20 Dec 2026 07:16:56 GMT",
-      "source": "BBC Arabic"
-    },
-    {
       "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
       "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
       "date": "Sun, 20 Dec 2026 17:57:08 GMT",
@@ -58,7 +58,7 @@
     {
       "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
       "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "date": "Sun, 20 Dec 2026 15:50:30 GMT",
+      "date": "Sun, 20 Dec 2026 22:19:15 GMT",
       "source": "BBC World"
     },
     {
@@ -176,6 +176,12 @@
       "source": "Guardian World"
     },
     {
+      "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+      "link": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+      "date": "Sun, 20 Dec 2026 23:07:02 GMT",
+      "source": "Guardian World"
+    },
+    {
       "title": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
       "link": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
       "date": "Sun, 20 Dec 2026 14:09:17 GMT",
@@ -185,12 +191,6 @@
       "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
       "link": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
       "date": "Sat, 19 Dec 2026 18:33:08 GMT",
-      "source": "Guardian World"
-    },
-    {
-      "title": "Rio beaches’ zero-tolerance operation ’targeting Black and poor people’",
-      "link": "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people",
-      "date": "Sat, 19 Dec 2026 11:00:36 GMT",
       "source": "Guardian World"
     },
     {
@@ -242,6 +242,12 @@
       "source": "Guardian Business"
     },
     {
+      "title": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
+      "link": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns",
+      "date": "Sun, 20 Dec 2026 17:28:46 -0500",
+      "source": "NPR World"
+    },
+    {
       "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
       "link": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
       "date": "Sun, 20 Dec 2026 09:12:40 -0500",
@@ -284,57 +290,51 @@
       "source": "NPR World"
     },
     {
-      "title": "Data centers are booming in Brazil. A climate fight is brewing",
-      "link": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
-      "date": "Fri, 18 Dec 2026 05:00:00 -0500",
-      "source": "NPR World"
+      "title": "Cyberattack targets Libya’s government websites, disrupts services",
+      "link": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
+      "date": "Mon, 21 Dec 2026 00:37:47 +0000",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "Why Mahamid Arabs are fleeing Niger for Nigeria",
+      "link": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria?traffic_source=rss",
+      "date": "Mon, 21 Dec 2026 00:10:26 +0000",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+      "date": "Mon, 21 Dec 2026 00:00:00 +0000",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "Students narrowly escape university fire in Hama, Syria",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss",
+      "date": "Sun, 20 Dec 2026 23:46:22 +0000",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
+      "date": "Sun, 20 Dec 2026 23:32:15 +0000",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "Lula names close adviser Audo Faleiro as Brazil’s next foreign minister",
+      "link": "https://www.aljazeera.com/news/2026/12/20/lula-names-close-adviser-audo-faleiro-as-brazils-next-foreign-minister?traffic_source=rss",
+      "date": "Sun, 20 Dec 2026 23:31:06 +0000",
+      "source": "Al Jazeera"
+    },
+    {
+      "title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
+      "link": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
+      "date": "Sun, 20 Dec 2026 22:28:58 +0000",
+      "source": "Al Jazeera"
     },
     {
       "title": "What will the end of the UN mission in Lebanon mean?",
       "link": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
       "date": "Sun, 20 Dec 2026 21:16:55 +0000",
-      "source": "Al Jazeera"
-    },
-    {
-      "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
-      "date": "Sun, 20 Dec 2026 20:47:08 +0000",
-      "source": "Al Jazeera"
-    },
-    {
-      "title": "Local New York governments sue Trump over Lake Ontario name change",
-      "link": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
-      "date": "Sun, 20 Dec 2026 20:40:02 +0000",
-      "source": "Al Jazeera"
-    },
-    {
-      "title": "Who is Iran’s new oil minister, Hamid Bovard?",
-      "link": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
-      "date": "Sun, 20 Dec 2026 20:19:08 +0000",
-      "source": "Al Jazeera"
-    },
-    {
-      "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
-      "link": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
-      "date": "Sun, 20 Dec 2026 20:01:23 +0000",
-      "source": "Al Jazeera"
-    },
-    {
-      "title": "Beirut shooting leaves one person dead after Hezbollah rally",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
-      "date": "Sun, 20 Dec 2026 19:32:57 +0000",
-      "source": "Al Jazeera"
-    },
-    {
-      "title": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
-      "link": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
-      "date": "Sun, 20 Dec 2026 18:37:44 +0000",
-      "source": "Al Jazeera"
-    },
-    {
-      "title": "Manchester United go bottom of Premier League table after defeat to Arsenal",
-      "link": "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal?traffic_source=rss",
-      "date": "Sun, 20 Dec 2026 18:33:17 +0000",
       "source": "Al Jazeera"
     }
   ]
