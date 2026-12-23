@@ -1,10 +1,22 @@
 {
-  "updated": "2026-12-22T22:29:08.925158+00:00",
+  "updated": "2026-12-23T02:46:22.467648+00:00",
   "items": [
     {
-      "title": "آيزنكوت يلتقي ترامب، وإيران تتصدر المحادثات بينهما",
+      "title": "من إيران إلى غزة وسوريا، ما الذي حمله أول لقاء بين آيزنكوت وترامب؟",
       "link": "https://www.bbc.com/arabic/articles/cw333v1k4187o?at_medium=RSS&at_campaign=rss",
-      "date": "Tue, 22 Dec 2026 22:20:31 GMT",
+      "date": "Wed, 23 Dec 2026 02:20:44 GMT",
+      "source": "BBC Arabic"
+    },
+    {
+      "title": "تصعيد بحري في الخليج: هجمات قبالة العراق وواشنطن تستهدف سفينة في خليج عُمان",
+      "link": "https://www.bbc.com/arabic/articles/c84gg90910lqo?at_medium=RSS&at_campaign=rss",
+      "date": "Tue, 22 Dec 2026 23:58:34 GMT",
+      "source": "BBC Arabic"
+    },
+    {
+      "title": "لماذا تتصاعد التوترات بين الولايات المتحدة وكوبا في الوقت الراهن؟",
+      "link": "https://www.bbc.com/arabic/articles/cmkggvn1lwexo?at_medium=RSS&at_campaign=rss",
+      "date": "Tue, 22 Dec 2026 23:20:38 GMT",
       "source": "BBC Arabic"
     },
     {
@@ -38,21 +50,9 @@
       "source": "BBC Arabic"
     },
     {
-      "title": "الرئيس اللبناني السابق ميشال عون ينتقد إجراءات المحقق العدلي بانفجار المرفأ ويصفها بتسوية غطّاها قرار قضائي",
-      "link": "https://www.bbc.com/arabic/articles/cw33gklkyz1eo?at_medium=RSS&at_campaign=rss",
-      "date": "Tue, 22 Dec 2026 12:21:24 GMT",
-      "source": "BBC Arabic"
-    },
-    {
-      "title": "واشنطن توافق على صفقة دفاعية محتملة مع السعودية بـ12 مليار دولار",
-      "link": "https://www.bbc.com/arabic/articles/cj5yy9ex33yyo?at_medium=RSS&at_campaign=rss",
-      "date": "Tue, 22 Dec 2026 11:48:37 GMT",
-      "source": "BBC Arabic"
-    },
-    {
-      "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
       "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "date": "Tue, 22 Dec 2026 21:08:21 GMT",
+      "date": "Wed, 23 Dec 2026 01:08:35 GMT",
       "source": "BBC World"
     },
     {
@@ -128,6 +128,12 @@
       "source": "BBC Business"
     },
     {
+      "title": "Why TV prices are beating inflation",
+      "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+      "date": "Wed, 23 Dec 2026 00:01:37 GMT",
+      "source": "BBC Business"
+    },
+    {
       "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
       "link": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
       "date": "Tue, 22 Dec 2026 07:28:17 GMT",
@@ -140,10 +146,10 @@
       "source": "BBC Business"
     },
     {
-      "title": "US passes bill to ban prediction market bets on death and war",
-      "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-      "date": "Tue, 22 Dec 2026 02:55:57 GMT",
-      "source": "BBC Business"
+      "title": "US homeland security orders Somali refugees to leave country or be deported",
+      "link": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
+      "date": "Wed, 23 Dec 2026 00:55:17 GMT",
+      "source": "Guardian World"
     },
     {
       "title": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
@@ -170,9 +176,9 @@
       "source": "Guardian World"
     },
     {
-      "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
-      "link": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
-      "date": "Fri, 18 Dec 2026 20:06:26 GMT",
+      "title": "Chile charges Anglo American executives over copper mine river spill",
+      "link": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
+      "date": "Wed, 23 Dec 2026 00:44:34 GMT",
       "source": "Guardian World"
     },
     {
@@ -188,15 +194,15 @@
       "source": "Guardian World"
     },
     {
-      "title": "Ex-US ambassador who was spy for Cuba agrees to be stripped of citizenship",
-      "link": "https://www.theguardian.com/us-news/2026/dec/22/victor-manuel-rocha-ambassador-cuba-spy-citizenship",
-      "date": "Tue, 22 Dec 2026 14:18:33 GMT",
-      "source": "Guardian World"
-    },
-    {
       "title": "Tough new rules for water firms could blow £4bn hole in public finances, No 10 told",
       "link": "https://www.theguardian.com/business/2026/dec/22/tough-new-rules-for-water-firms-could-blow-4bn-hole-in-public-finances-no-10-told",
       "date": "Tue, 22 Dec 2026 18:00:09 GMT",
+      "source": "Guardian Business"
+    },
+    {
+      "title": "UK grid operator says it may need more cash as balancing costs rise",
+      "link": "https://www.theguardian.com/environment/2026/dec/22/uk-grid-operator-says-it-may-need-more-cash-as-balancing-costs-rise",
+      "date": "Tue, 22 Dec 2026 19:32:42 GMT",
       "source": "Guardian Business"
     },
     {
@@ -206,15 +212,15 @@
       "source": "Guardian Business"
     },
     {
-      "title": "Christmas squishy gift warning after 1.3m toys barred in UK over health risks",
-      "link": "https://www.theguardian.com/lifeandstyle/2026/dec/22/christmas-squishy-gift-warning-toys-health-risks-uk",
-      "date": "Tue, 22 Dec 2026 16:42:22 GMT",
-      "source": "Guardian Business"
-    },
-    {
       "title": "‘We know the Russian threats’: how plans for a military drone factory divided an English village",
       "link": "https://www.theguardian.com/business/2026/dec/22/semley-wiltshire-village-drone-factory-rotron",
       "date": "Tue, 22 Dec 2026 07:00:59 GMT",
+      "source": "Guardian Business"
+    },
+    {
+      "title": "Christmas squishy gift warning after 1.3m toys barred in UK over health risks",
+      "link": "https://www.theguardian.com/lifeandstyle/2026/dec/22/christmas-squishy-gift-warning-toys-health-risks-uk",
+      "date": "Tue, 22 Dec 2026 16:42:22 GMT",
       "source": "Guardian Business"
     },
     {
@@ -224,21 +230,15 @@
       "source": "Guardian Business"
     },
     {
-      "title": "Gold poised for worst year since 2013 and first annual fall in four years",
-      "link": "https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years",
-      "date": "Tue, 22 Dec 2026 12:00:04 GMT",
-      "source": "Guardian Business"
-    },
-    {
       "title": "Wessex Water faces prosecution over alleged illegal sewage discharges",
       "link": "https://www.theguardian.com/environment/2026/dec/22/wessex-water-prosecution-alleged-sewage-discharges",
       "date": "Tue, 22 Dec 2026 13:02:28 GMT",
       "source": "Guardian Business"
     },
     {
-      "title": "AI could ‘blow £110bn hole’ in Britain’s public finances by 2036, impact study shows",
-      "link": "https://www.theguardian.com/technology/2026/dec/22/ai-britain-public-finances-2036",
-      "date": "Tue, 22 Dec 2026 00:01:48 GMT",
+      "title": "Gold poised for worst year since 2013 and first annual fall in four years",
+      "link": "https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years",
+      "date": "Tue, 22 Dec 2026 12:00:04 GMT",
       "source": "Guardian Business"
     },
     {
@@ -290,51 +290,51 @@
       "source": "NPR World"
     },
     {
-      "title": "Crane falls onto six-storey apartment building in Istanbul",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/crane-falls-onto-six-storey-apartment-building-in-istanbul?traffic_source=rss",
-      "date": "Tue, 22 Dec 2026 22:17:06 +0000",
+      "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
+      "link": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
+      "date": "Wed, 23 Dec 2026 01:49:45 +0000",
       "source": "Al Jazeera"
     },
     {
-      "title": "Mexico’s president condemns death of another Mexican in US ICE custody",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss",
-      "date": "Tue, 22 Dec 2026 22:13:39 +0000",
+      "title": "Anti-Eisenkot government protests in Israel",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss",
+      "date": "Wed, 23 Dec 2026 01:48:47 +0000",
       "source": "Al Jazeera"
     },
     {
-      "title": "More than 70 quarantined in Swiss border city after measles outbreak",
-      "link": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss",
-      "date": "Tue, 22 Dec 2026 22:06:12 +0000",
+      "title": "Eisenkot thanks ‘best friend of Israel’ Trump",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss",
+      "date": "Wed, 23 Dec 2026 01:20:45 +0000",
       "source": "Al Jazeera"
     },
     {
-      "title": "Maradona’s medical team sentenced over football legend’s death",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss",
-      "date": "Tue, 22 Dec 2026 21:34:26 +0000",
+      "title": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
+      "link": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss",
+      "date": "Wed, 23 Dec 2026 01:08:42 +0000",
       "source": "Al Jazeera"
     },
     {
-      "title": "Father tries to build a life in Spain after Israel killed his wife and son",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss",
-      "date": "Tue, 22 Dec 2026 21:31:52 +0000",
+      "title": "SpaceX completes historic double-catch of orbital rocket",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss",
+      "date": "Wed, 23 Dec 2026 00:47:26 +0000",
       "source": "Al Jazeera"
     },
     {
-      "title": "Are Hezbollah protests an existential fight?",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/are-hezbollah-protests-an-existential-fight?traffic_source=rss",
-      "date": "Tue, 22 Dec 2026 21:26:19 +0000",
+      "title": "IMF approves $2bn loan for Senegal as Olympic workers await pay",
+      "link": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay?traffic_source=rss",
+      "date": "Wed, 23 Dec 2026 00:33:28 +0000",
       "source": "Al Jazeera"
     },
     {
-      "title": "Blackouts and high prices dim Christmas in Cuba",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/blackouts-and-high-prices-dim-christmas-in-cuba?traffic_source=rss",
-      "date": "Tue, 22 Dec 2026 21:21:46 +0000",
+      "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+      "link": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+      "date": "Wed, 23 Dec 2026 00:18:25 +0000",
       "source": "Al Jazeera"
     },
     {
-      "title": "Ethiopia seeks $22.5bn compensation from Egypt over Nile projects",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/ethiopia-seeks-22-5bn-compensation-from-egypt-over-nile-projects?traffic_source=rss",
-      "date": "Tue, 22 Dec 2026 21:19:02 +0000",
+      "title": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
+      "date": "Wed, 23 Dec 2026 00:00:00 +0000",
       "source": "Al Jazeera"
     }
   ]
