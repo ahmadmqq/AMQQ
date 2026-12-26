@@ -1,10 +1,16 @@
 {
-  "updated": "2026-12-26T20:28:15.966762+00:00",
+  "updated": "2026-12-26T23:53:50.809574+00:00",
   "items": [
     {
-      "title": "عاجل: الجيش الإسرائيلي يعلن قيادي كبير في حزب الله",
+      "title": "الجيش الإسرائيلي يعلن استهداف بلال أبو عيسى رئيس أركان حزب الله في غارة جوية بوسط لبنان",
       "link": "https://www.bbc.com/arabic/articles/cjg44z9v7rz3o?at_medium=RSS&at_campaign=rss",
-      "date": "Sat, 26 Dec 2026 20:25:32 GMT",
+      "date": "Sat, 26 Dec 2026 23:13:48 GMT",
+      "source": "BBC Arabic"
+    },
+    {
+      "title": "تعليق الرحلات الجوية في مطار بيروت صباح الأحد عقب إغلاق أنصار حزب الله الطرق المؤدية إليه",
+      "link": "https://www.bbc.com/arabic/articles/ck1lln9230rzo?at_medium=RSS&at_campaign=rss",
+      "date": "Sat, 26 Dec 2026 23:35:27 GMT",
       "source": "BBC Arabic"
     },
     {
@@ -26,12 +32,6 @@
       "source": "BBC Arabic"
     },
     {
-      "title": "أنصار حزب الله يقطعون الطرق المؤدية إلى مطار بيروت، وجعجع يدعو السلطات إلى تحمّل مسؤولياتها",
-      "link": "https://www.bbc.com/arabic/articles/ck1lln9230rzo?at_medium=RSS&at_campaign=rss",
-      "date": "Sat, 26 Dec 2026 17:30:24 GMT",
-      "source": "BBC Arabic"
-    },
-    {
       "title": "إثيوبيا تنفي انطلاق هجمات على السودان من أراضيها، والخارجية السودانية تعتبر ما جرى \"إعلان حرب\"",
       "link": "https://www.bbc.com/arabic/articles/cq3ddxedp22ko?at_medium=RSS&at_campaign=rss",
       "date": "Sat, 26 Dec 2026 10:32:01 GMT",
@@ -48,6 +48,12 @@
       "link": "https://www.bbc.com/arabic/articles/cqn77mk7267xo?at_medium=RSS&at_campaign=rss",
       "date": "Sat, 26 Dec 2026 08:50:05 GMT",
       "source": "BBC Arabic"
+    },
+    {
+      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "date": "Sat, 26 Dec 2026 21:38:10 GMT",
+      "source": "BBC World"
     },
     {
       "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
@@ -68,15 +74,15 @@
       "source": "BBC World"
     },
     {
-      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-      "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-      "date": "Sat, 26 Dec 2026 18:27:47 GMT",
+      "title": "Pro-Netanyahu protesters clash with Israeli police leaving 31 officers injured",
+      "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "date": "Sat, 26 Dec 2026 23:50:12 GMT",
       "source": "BBC World"
     },
     {
-      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-      "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-      "date": "Sat, 26 Dec 2026 18:18:43 GMT",
+      "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+      "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "date": "Sat, 26 Dec 2026 23:03:13 GMT",
       "source": "BBC World"
     },
     {
@@ -86,15 +92,9 @@
       "source": "BBC World"
     },
     {
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "date": "Sat, 26 Dec 2026 15:19:58 GMT",
-      "source": "BBC World"
-    },
-    {
-      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
-      "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-      "date": "Sat, 26 Dec 2026 12:10:29 GMT",
+      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "date": "Sat, 26 Dec 2026 20:45:16 GMT",
       "source": "BBC World"
     },
     {
@@ -200,15 +200,9 @@
       "source": "Guardian Business"
     },
     {
-      "title": "Unregulated gambling firms to be banned from sponsoring Premier League clubs",
-      "link": "https://www.theguardian.com/society/2026/dec/26/unregulated-gambling-firms-to-be-banned-from-sponsoring-premier-league-clubs",
-      "date": "Sat, 26 Dec 2026 09:00:17 GMT",
-      "source": "Guardian Business"
-    },
-    {
-      "title": "Fewer shoppers expected on UK high streets for Boxing Day sales as households squeezed",
-      "link": "https://www.theguardian.com/business/2026/dec/26/fewer-shoppers-expected-on-uk-high-streets-for-boxing-day-sales-as-households-squeezed",
-      "date": "Sat, 26 Dec 2026 07:00:14 GMT",
+      "title": "Pass the brine! Pickle juice drinks prove popular this Christmas",
+      "link": "https://www.theguardian.com/business/2026/dec/26/pickle-juice-brine-soft-drinks-christmas",
+      "date": "Sat, 26 Dec 2026 12:00:20 GMT",
       "source": "Guardian Business"
     },
     {
@@ -218,15 +212,15 @@
       "source": "Guardian Business"
     },
     {
-      "title": "Pass the brine! Pickle juice drinks prove popular this Christmas",
-      "link": "https://www.theguardian.com/business/2026/dec/26/pickle-juice-brine-soft-drinks-christmas",
-      "date": "Sat, 26 Dec 2026 12:00:20 GMT",
-      "source": "Guardian Business"
-    },
-    {
       "title": "‘We all need a bit more love in this world’: the English town home to two new romance bookshops",
       "link": "https://www.theguardian.com/books/2026/dec/26/english-town-cirencester-two-new-romance-bookshops",
       "date": "Sat, 26 Dec 2026 13:00:22 GMT",
+      "source": "Guardian Business"
+    },
+    {
+      "title": "The silver dollar: why 50-plus influencers are fashion and beauty’s hottest ticket",
+      "link": "https://www.theguardian.com/media/2026/dec/26/silver-dollar-influencers-50-plus-influencers-fashion-beauty",
+      "date": "Sat, 26 Dec 2026 15:00:24 GMT",
       "source": "Guardian Business"
     },
     {
@@ -236,10 +230,22 @@
       "source": "Guardian Business"
     },
     {
-      "title": "The silver dollar: why 50-plus influencers are fashion and beauty’s hottest ticket",
-      "link": "https://www.theguardian.com/media/2026/dec/26/silver-dollar-influencers-50-plus-influencers-fashion-beauty",
-      "date": "Sat, 26 Dec 2026 15:00:24 GMT",
+      "title": "Cash for cachet: tech bros are buying their way into fashion and film",
+      "link": "https://www.theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley",
+      "date": "Sat, 26 Dec 2026 11:00:22 GMT",
       "source": "Guardian Business"
+    },
+    {
+      "title": "Drugs are a drain on Britain’s economy. Politicians must tackle the issue head on",
+      "link": "https://www.theguardian.com/business/2026/dec/26/drugs-britain-economy-burnham-10-year-plan",
+      "date": "Sat, 26 Dec 2026 16:00:26 GMT",
+      "source": "Guardian Business"
+    },
+    {
+      "title": "A temporary Secretary-General to lead the U.N. at the start of 2027",
+      "link": "https://www.npr.org/2026/12/26/nx-s1-6088789-e1/a-temporary-secretary-general-to-lead-the-u-n-at-the-start-of-2027",
+      "date": "Sat, 26 Dec 2026 17:21:34 -0500",
+      "source": "NPR World"
     },
     {
       "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
@@ -284,57 +290,51 @@
       "source": "NPR World"
     },
     {
-      "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
-      "link": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
-      "date": "Thu, 24 Dec 2026 16:27:24 -0500",
-      "source": "NPR World"
-    },
-    {
-      "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
-      "link": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
-      "date": "Sat, 26 Dec 2026 19:31:34 +0000",
+      "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
+      "link": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
+      "date": "Sat, 26 Dec 2026 23:26:07 +0000",
       "source": "Al Jazeera"
     },
     {
-      "title": "Can the US block China’s access to AI chips?",
-      "link": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
-      "date": "Sat, 26 Dec 2026 19:04:00 +0000",
+      "title": "Man City beat Newcastle despite Donnarumma howler, while Brighton win again",
+      "link": "https://www.aljazeera.com/sports/2026/12/26/man-city-beat-newcastle-despite-donnarumma-howler-while-brighton-win-again?traffic_source=rss",
+      "date": "Sat, 26 Dec 2026 23:25:44 +0000",
       "source": "Al Jazeera"
     },
     {
-      "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
-      "link": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
-      "date": "Sat, 26 Dec 2026 18:44:12 +0000",
+      "title": "How Europe’s security organisation narrowly avoided a breakdown",
+      "link": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss",
+      "date": "Sat, 26 Dec 2026 23:05:52 +0000",
       "source": "Al Jazeera"
     },
     {
-      "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
-      "link": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
-      "date": "Sat, 26 Dec 2026 17:54:47 +0000",
+      "title": "Who are Manchester United’s top five January transfer window targets?",
+      "link": "https://www.aljazeera.com/sports/2026/12/26/who-are-manchester-uniteds-top-five-january-transfer-window-targets?traffic_source=rss",
+      "date": "Sat, 26 Dec 2026 22:19:57 +0000",
       "source": "Al Jazeera"
     },
     {
-      "title": "Peruvians fight on Christmas Day to settle disputes",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss",
-      "date": "Sat, 26 Dec 2026 17:24:30 +0000",
+      "title": "Halal butchery in France faces online Islamophobic attacks",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss",
+      "date": "Sat, 26 Dec 2026 21:44:53 +0000",
       "source": "Al Jazeera"
     },
     {
-      "title": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/moment-landslide-crashes-down-an-indonesian-hillside-on-christmas-day?traffic_source=rss",
-      "date": "Sat, 26 Dec 2026 17:05:04 +0000",
+      "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
+      "date": "Sat, 26 Dec 2026 21:37:24 +0000",
       "source": "Al Jazeera"
     },
     {
-      "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
-      "date": "Sat, 26 Dec 2026 16:55:29 +0000",
+      "title": "Poland and Finland report new Russian military airspace violations",
+      "link": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+      "date": "Sat, 26 Dec 2026 21:25:48 +0000",
       "source": "Al Jazeera"
     },
     {
-      "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
-      "link": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
-      "date": "Sat, 26 Dec 2026 16:39:26 +0000",
+      "title": "Hand signal saves pregnant domestic abuse victim in the UK",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_hand-signal-saves-domestic-abuse-victim-in-the-uk-261226?traffic_source=rss",
+      "date": "Sat, 26 Dec 2026 21:21:51 +0000",
       "source": "Al Jazeera"
     }
   ]
