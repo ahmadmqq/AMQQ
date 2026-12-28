@@ -1,10 +1,16 @@
 {
-  "updated": "2026-12-27T21:23:14.509808+00:00",
+  "updated": "2026-12-28T01:24:55.191493+00:00",
   "items": [
     {
-      "title": "الحوثيون يعلنون مسؤوليتهم عن هجوم في جدّة",
+      "title": "عاجل: ثلاثة انفجارات متلاحقة في الضاحية الجنوبية لبيروت، والجيش الإسرائيلي ينفي شن غارات على المنطقة",
+      "link": "https://www.bbc.com/arabic/articles/crwyyw5xyx89o?at_medium=RSS&at_campaign=rss",
+      "date": "Mon, 28 Dec 2026 01:22:16 GMT",
+      "source": "BBC Arabic"
+    },
+    {
+      "title": "الحوثيون يعلنون مسؤوليتهم عن هجوم استهدف محطة كهرباء سعودية",
       "link": "https://www.bbc.com/arabic/articles/cw233np150vmo?at_medium=RSS&at_campaign=rss",
-      "date": "Sun, 27 Dec 2026 21:03:05 GMT",
+      "date": "Sun, 27 Dec 2026 22:49:12 GMT",
       "source": "BBC Arabic"
     },
     {
@@ -44,12 +50,6 @@
       "source": "BBC Arabic"
     },
     {
-      "title": "هل يواجه البشر مصير الديناصورات؟",
-      "link": "https://www.bbc.com/arabic/articles/c933gdxj18l3o?at_medium=RSS&at_campaign=rss",
-      "date": "Sun, 27 Dec 2026 07:21:55 GMT",
-      "source": "BBC Arabic"
-    },
-    {
       "title": "Funeral held for Hezbollah commander killed in Israeli strike",
       "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
       "date": "Sun, 27 Dec 2026 17:51:10 GMT",
@@ -76,13 +76,13 @@
     {
       "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
       "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-      "date": "Sun, 27 Dec 2026 18:18:37 GMT",
+      "date": "Sun, 27 Dec 2026 22:37:54 GMT",
       "source": "BBC World"
     },
     {
       "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
       "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-      "date": "Sun, 27 Dec 2026 15:37:15 GMT",
+      "date": "Sun, 27 Dec 2026 21:55:31 GMT",
       "source": "BBC World"
     },
     {
@@ -96,6 +96,12 @@
       "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
       "date": "Sun, 27 Dec 2026 09:13:58 GMT",
       "source": "BBC World"
+    },
+    {
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "date": "Sun, 27 Dec 2026 22:57:46 GMT",
+      "source": "BBC Business"
     },
     {
       "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
@@ -125,12 +131,6 @@
       "title": "Record rush to court before no-fault evictions ended",
       "link": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
       "date": "Sun, 27 Dec 2026 08:03:38 GMT",
-      "source": "BBC Business"
-    },
-    {
-      "title": "China warns of global economic chaos over US chip law",
-      "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "date": "Fri, 25 Dec 2026 14:01:20 GMT",
       "source": "BBC Business"
     },
     {
@@ -176,9 +176,9 @@
       "source": "Guardian World"
     },
     {
-      "title": "Caribbean countries offer to mediate talks between Cuba and the US",
+      "title": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
       "link": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
-      "date": "Sun, 27 Dec 2026 19:52:14 GMT",
+      "date": "Sun, 27 Dec 2026 21:47:29 GMT",
       "source": "Guardian World"
     },
     {
@@ -242,6 +242,12 @@
       "source": "Guardian Business"
     },
     {
+      "title": "Indian nun who accused a bishop of rape launches a clothing brand",
+      "link": "https://www.npr.org/2026/12/27/nx-s1-6057850/indian-nun-who-accused-a-bishop-of-rape-launches-a-clothing-brand",
+      "date": "Sun, 27 Dec 2026 17:01:16 -0500",
+      "source": "NPR World"
+    },
+    {
       "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
       "link": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
       "date": "Sun, 27 Dec 2026 16:12:10 -0500",
@@ -284,57 +290,51 @@
       "source": "NPR World"
     },
     {
-      "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
-      "link": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
-      "date": "Sat, 26 Dec 2026 12:13:16 -0500",
-      "source": "NPR World"
-    },
-    {
-      "title": "Serbia’s student-backed Saicic projected to win presidential election",
-      "link": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
-      "date": "Sun, 27 Dec 2026 20:50:19 +0000",
+      "title": "Key Malaysian political coalition heeds king, agrees to stay in government",
+      "link": "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss",
+      "date": "Mon, 28 Dec 2026 00:52:59 +0000",
       "source": "Al Jazeera"
     },
     {
-      "title": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
-      "link": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss",
-      "date": "Sun, 27 Dec 2026 20:45:19 +0000",
+      "title": "Serbia’s Saicic set to win presidential vote",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
+      "date": "Mon, 28 Dec 2026 00:37:14 +0000",
       "source": "Al Jazeera"
     },
     {
-      "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
-      "link": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
-      "date": "Sun, 27 Dec 2026 20:37:26 +0000",
+      "title": "After France, who will shape the Sahel?",
+      "link": "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel?traffic_source=rss",
+      "date": "Mon, 28 Dec 2026 00:33:07 +0000",
       "source": "Al Jazeera"
     },
     {
-      "title": "Can Iraq’s PM bring armed factions under government control?",
-      "link": "https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control?traffic_source=rss",
-      "date": "Sun, 27 Dec 2026 19:53:49 +0000",
+      "title": "How Trump’s fuel embargo is devastating healthcare in Cuba",
+      "link": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
+      "date": "Mon, 28 Dec 2026 00:17:14 +0000",
       "source": "Al Jazeera"
     },
     {
-      "title": "Sudan declares Ethiopia an aggressor state over alleged attacks",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
-      "date": "Sun, 27 Dec 2026 19:27:35 +0000",
+      "title": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
+      "link": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
+      "date": "Mon, 28 Dec 2026 00:09:28 +0000",
       "source": "Al Jazeera"
     },
     {
-      "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
-      "link": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
-      "date": "Sun, 27 Dec 2026 19:20:39 +0000",
+      "title": "Iran war live: Explosions hit Beirut’s Hay Madi amid Hezbollah protests",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
+      "date": "Mon, 28 Dec 2026 00:00:00 +0000",
       "source": "Al Jazeera"
     },
     {
-      "title": "Manchester United beat Nottingham Forest 2-0 to move out of relegation zone",
-      "link": "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss",
-      "date": "Sun, 27 Dec 2026 19:04:23 +0000",
+      "title": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
+      "link": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
+      "date": "Sun, 27 Dec 2026 23:30:10 +0000",
       "source": "Al Jazeera"
     },
     {
-      "title": "Rival protests erupt in Bangladesh over Hasina’s return plans",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss",
-      "date": "Sun, 27 Dec 2026 18:46:51 +0000",
+      "title": "Boat accident in Ecuador kills at least six during El Nino-fuelled storms",
+      "link": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss",
+      "date": "Sun, 27 Dec 2026 23:11:19 +0000",
       "source": "Al Jazeera"
     }
   ]
