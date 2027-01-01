@@ -1,16 +1,16 @@
 {
-  "updated": "2027-01-01T00:08:42.745857+00:00",
+  "updated": "2027-01-01T06:41:48.332044+00:00",
   "items": [
     {
-      "title": "أوروبا والشرق الأوسط وأفريقيا تستقبل عام 2027، وتواصل احتفالات العام الجديد في جميع أنحاء العالم",
-      "link": "https://www.bbc.com/arabic/articles/cxr55d9zq71yo?at_medium=RSS&at_campaign=rss",
-      "date": "Fri, 01 Jan 2027 00:04:48 GMT",
+      "title": "ترامب: \"لم أتخذ قراراً بشأن استئناف الضربات العسكرية ضد إيران\"",
+      "link": "https://www.bbc.com/arabic/articles/cq999p9x4m2zo?at_medium=RSS&at_campaign=rss",
+      "date": "Fri, 01 Jan 2027 05:16:05 GMT",
       "source": "BBC Arabic"
     },
     {
-      "title": "ليبرمان يضع مهلة أمام مجلس السلام لنزع سلاح حماس، أو \"التدخل عسكرياً\"",
-      "link": "https://www.bbc.com/arabic/articles/cwzrrv26y2vro?at_medium=RSS&at_campaign=rss",
-      "date": "Thu, 31 Dec 2026 19:38:01 GMT",
+      "title": "بالصور: كيف استقبل العالم عام 2027؟",
+      "link": "https://www.bbc.com/arabic/articles/cxr55d9zq71yo?at_medium=RSS&at_campaign=rss",
+      "date": "Fri, 01 Jan 2027 00:45:07 GMT",
       "source": "BBC Arabic"
     },
     {
@@ -20,9 +20,9 @@
       "source": "BBC Arabic"
     },
     {
-      "title": "عراقجي: إيران مستعدة للعودة إلى الحرب",
-      "link": "https://www.bbc.com/arabic/articles/cmvggnvde7lpo?at_medium=RSS&at_campaign=rss",
-      "date": "Thu, 31 Dec 2026 13:25:30 GMT",
+      "title": "ليبرمان يضع مهلة أمام مجلس السلام لنزع سلاح حماس، أو \"التدخل عسكرياً\"",
+      "link": "https://www.bbc.com/arabic/articles/cwzrrv26y2vro?at_medium=RSS&at_campaign=rss",
+      "date": "Thu, 31 Dec 2026 19:38:01 GMT",
       "source": "BBC Arabic"
     },
     {
@@ -50,9 +50,15 @@
       "source": "BBC Arabic"
     },
     {
+      "title": "At least 60 dead after avalanche buries Kashmir village",
+      "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "date": "Fri, 01 Jan 2027 01:43:18 GMT",
+      "source": "BBC World"
+    },
+    {
       "title": "Trump raises US auto tariffs on Canada in trade war escalation",
       "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-      "date": "Thu, 31 Dec 2026 23:49:15 GMT",
+      "date": "Fri, 01 Jan 2027 04:10:27 GMT",
       "source": "BBC World"
     },
     {
@@ -68,15 +74,15 @@
       "source": "BBC World"
     },
     {
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "date": "Thu, 31 Dec 2026 17:53:40 GMT",
+      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "date": "Fri, 01 Jan 2027 02:52:11 GMT",
       "source": "BBC World"
     },
     {
-      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-      "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-      "date": "Thu, 31 Dec 2026 12:33:17 GMT",
+      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+      "date": "Fri, 01 Jan 2027 01:08:55 GMT",
       "source": "BBC World"
     },
     {
@@ -86,16 +92,16 @@
       "source": "BBC World"
     },
     {
-      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
-      "link": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
-      "date": "Thu, 31 Dec 2026 17:09:13 GMT",
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "date": "Thu, 31 Dec 2026 12:33:17 GMT",
       "source": "BBC World"
     },
     {
-      "title": "Trump signs legislation to ban Chinese cars from US market",
-      "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-      "date": "Thu, 31 Dec 2026 07:20:23 GMT",
-      "source": "BBC World"
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "date": "Fri, 01 Jan 2027 04:10:27 GMT",
+      "source": "BBC Business"
     },
     {
       "title": "Why has the US banned Chinese cars?",
@@ -140,12 +146,6 @@
       "source": "BBC Business"
     },
     {
-      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-      "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-      "date": "Thu, 31 Dec 2026 01:52:39 GMT",
-      "source": "BBC Business"
-    },
-    {
       "title": "After 30 years, is the ANC’s domination of South African politics fading?",
       "link": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading",
       "date": "Thu, 31 Dec 2026 06:00:44 GMT",
@@ -176,6 +176,12 @@
       "source": "Guardian World"
     },
     {
+      "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
+      "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
+      "date": "Fri, 01 Jan 2027 01:02:27 GMT",
+      "source": "Guardian World"
+    },
+    {
       "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
       "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
       "date": "Thu, 31 Dec 2026 23:20:27 GMT",
@@ -185,12 +191,6 @@
       "title": "Trump says US working to get stranded Americans out of Cuba",
       "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
       "date": "Thu, 31 Dec 2026 20:27:00 GMT",
-      "source": "Guardian World"
-    },
-    {
-      "title": "Cuba releases dissident arrested shortly after US attack on Havana base",
-      "link": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
-      "date": "Thu, 31 Dec 2026 18:24:38 GMT",
       "source": "Guardian World"
     },
     {
@@ -242,6 +242,12 @@
       "source": "Guardian Business"
     },
     {
+      "title": "The year ahead: What the world can expect in 2027",
+      "link": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
+      "date": "Fri, 01 Jan 2027 00:00:00 -0500",
+      "source": "NPR World"
+    },
+    {
       "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
       "link": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
       "date": "Thu, 31 Dec 2026 12:24:51 -0500",
@@ -284,57 +290,51 @@
       "source": "NPR World"
     },
     {
-      "title": "Experts challenge Trump's claims about Cuba's drone program after U.S. strike",
-      "link": "https://www.npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike",
-      "date": "Wed, 30 Dec 2026 07:02:58 -0500",
-      "source": "NPR World"
-    },
-    {
-      "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
-      "link": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss",
-      "date": "Thu, 31 Dec 2026 22:27:48 +0000",
+      "title": "JJ Gabriel, 16-year-old sensation, joins Real Madrid after Man United exit",
+      "link": "https://www.aljazeera.com/sports/2027/1/1/jj-gabriel-manchester-united-real-madrid-transfer-sign-football?traffic_source=rss",
+      "date": "Fri, 01 Jan 2027 06:02:08 +0000",
       "source": "Al Jazeera"
     },
     {
-      "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
-      "date": "Thu, 31 Dec 2026 21:17:56 +0000",
+      "title": "Putin hails war effort as Russians wish for peace",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss",
+      "date": "Fri, 01 Jan 2027 06:01:15 +0000",
       "source": "Al Jazeera"
     },
     {
-      "title": "Lula excludes former environment minister from new cabinet",
-      "link": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss",
-      "date": "Thu, 31 Dec 2026 20:56:00 +0000",
+      "title": "Photos: World welcomes 2027 with fireworks, music and tradition",
+      "link": "https://www.aljazeera.com/gallery/2027/1/1/photos-world-welcomes-2027-with-fireworks-music-and-tradition?traffic_source=rss",
+      "date": "Fri, 01 Jan 2027 05:59:38 +0000",
       "source": "Al Jazeera"
     },
     {
-      "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
-      "link": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
-      "date": "Thu, 31 Dec 2026 20:46:16 +0000",
+      "title": "Ukraine’s Zelenskyy urges country to stand strong against Russia",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia?traffic_source=rss",
+      "date": "Fri, 01 Jan 2027 05:54:42 +0000",
       "source": "Al Jazeera"
     },
     {
-      "title": "Colombian president warns of ‘intensified offensive’ after new drone attack",
-      "link": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
-      "date": "Thu, 31 Dec 2026 20:34:16 +0000",
+      "title": "Tesla showcases humanoids amid growing fears over AI-related job losseds",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/tesla-showcases-humanoids-amid-growing-fears-over-ai-related-job-losseds?traffic_source=rss",
+      "date": "Fri, 01 Jan 2027 05:17:12 +0000",
       "source": "Al Jazeera"
     },
     {
-      "title": "Gurez avalanche in Kashmir region reported days after it struck",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss",
-      "date": "Thu, 31 Dec 2026 20:28:53 +0000",
+      "title": "Biggest sporting events of 2027: AFCON, Cricket World Cup and more",
+      "link": "https://www.aljazeera.com/sports/2027/1/1/biggest-sporting-events-of-2027-afcon-cricket-world-cup-and-more?traffic_source=rss",
+      "date": "Fri, 01 Jan 2027 05:00:35 +0000",
       "source": "Al Jazeera"
     },
     {
-      "title": "Cities across the world are welcoming 2027",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/cities-across-the-world-are-welcoming-2027?traffic_source=rss",
-      "date": "Thu, 31 Dec 2026 20:14:31 +0000",
+      "title": "California Supreme Court blocks Newsom’s bid to commute all death sentences",
+      "link": "https://www.aljazeera.com/news/2027/1/1/california-supreme-court-blocks-newsoms-bid-to-commute-all-death-sentences?traffic_source=rss",
+      "date": "Fri, 01 Jan 2027 04:47:57 +0000",
       "source": "Al Jazeera"
     },
     {
-      "title": "Thai devotees embrace symbolic rebirth inside coffins for 2027",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/thai-devotees-embrace-symbolic-rebirth-inside-coffins-for-2027?traffic_source=rss",
-      "date": "Thu, 31 Dec 2026 19:53:38 +0000",
+      "title": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
+      "link": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
+      "date": "Fri, 01 Jan 2027 02:47:11 +0000",
       "source": "Al Jazeera"
     }
   ]
