@@ -1,10 +1,22 @@
 {
-  "updated": "2027-01-01T21:45:13.492498+00:00",
+  "updated": "2027-01-02T02:14:55.552472+00:00",
   "items": [
+    {
+      "title": "آيزنكوت يقول إن الضربات الإسرائيلية الأميركية تستهدف قدرات نووية وعسكرية إيرانية، وطهران تعلن بدء \"ردٍ ساحق وحاسم\"",
+      "link": "https://www.bbc.co.uk/arabic/live/c60rr108y98nt?at_medium=RSS&at_campaign=rss",
+      "date": "",
+      "source": "BBC Arabic"
+    },
     {
       "title": "السعودية وتركيا ومصر في اجتماع إقليمي في طهران، وبريطانيا تسحب موظفيها من إيران كإجراء احترازي",
       "link": "https://www.bbc.com/arabic/articles/crx227qd90xxo?at_medium=RSS&at_campaign=rss",
       "date": "Fri, 01 Jan 2027 19:54:55 GMT",
+      "source": "BBC Arabic"
+    },
+    {
+      "title": "انفجار يهز حياً بـ \"أكمله\" في نيويورك ويسفر عن 8 إصابات",
+      "link": "https://www.bbc.com/arabic/articles/cqzjj4km7k4po?at_medium=RSS&at_campaign=rss",
+      "date": "Fri, 01 Jan 2027 22:38:19 GMT",
       "source": "BBC Arabic"
     },
     {
@@ -38,18 +50,6 @@
       "source": "BBC Arabic"
     },
     {
-      "title": "مقتل 11 يمنياً في غارة شمالي صنعاء، واستهداف مسجد في تعز",
-      "link": "https://www.bbc.com/arabic/articles/c8zxx1yq2lv9o?at_medium=RSS&at_campaign=rss",
-      "date": "Fri, 01 Jan 2027 11:48:35 GMT",
-      "source": "BBC Arabic"
-    },
-    {
-      "title": "بالصور: كيف استقبل العالم سنة 2027؟",
-      "link": "https://www.bbc.com/arabic/articles/cxr55d9zq71yo?at_medium=RSS&at_campaign=rss",
-      "date": "Fri, 01 Jan 2027 12:55:06 GMT",
-      "source": "BBC Arabic"
-    },
-    {
       "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
       "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
       "date": "Fri, 01 Jan 2027 17:37:50 GMT",
@@ -68,9 +68,9 @@
       "source": "BBC World"
     },
     {
-      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
       "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-      "date": "Fri, 01 Jan 2027 20:09:27 GMT",
+      "date": "Fri, 01 Jan 2027 22:20:53 GMT",
       "source": "BBC World"
     },
     {
@@ -80,9 +80,9 @@
       "source": "BBC World"
     },
     {
-      "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
       "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-      "date": "Fri, 01 Jan 2027 20:52:08 GMT",
+      "date": "Fri, 01 Jan 2027 23:42:46 GMT",
       "source": "BBC World"
     },
     {
@@ -242,6 +242,24 @@
       "source": "Guardian Business"
     },
     {
+      "title": "The U.S. and Israel have launched new strikes against Iran",
+      "link": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+      "date": "Fri, 01 Jan 2027 18:48:46 -0500",
+      "source": "NPR World"
+    },
+    {
+      "title": "Avalanches kill dozens in the Indian Himalayas",
+      "link": "https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas",
+      "date": "Fri, 01 Jan 2027 18:13:48 -0500",
+      "source": "NPR World"
+    },
+    {
+      "title": "For decades, this sculptor has carved the faces of famous Georgians in huge boulders",
+      "link": "https://www.npr.org/2027/01/01/nx-s1-6085668/for-decades-this-sculptor-has-carved-the-faces-of-famous-georgians-in-huge-boulders",
+      "date": "Fri, 01 Jan 2027 17:42:49 -0500",
+      "source": "NPR World"
+    },
+    {
       "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
       "link": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
       "date": "Fri, 01 Jan 2027 07:23:19 -0500",
@@ -272,69 +290,51 @@
       "source": "NPR World"
     },
     {
-      "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
-      "link": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
-      "date": "Thu, 31 Dec 2026 06:13:35 -0500",
-      "source": "NPR World"
-    },
-    {
-      "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-      "link": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
-      "date": "Thu, 31 Dec 2026 04:56:52 -0500",
-      "source": "NPR World"
-    },
-    {
-      "title": "Honoring the team behind NPR's Morning Edition in 2026",
-      "link": "https://www.npr.org/2026/12/31/nx-s1-6030617/morning-edition-team-2026-behind-the-scenes",
-      "date": "Thu, 31 Dec 2026 04:47:56 -0500",
-      "source": "NPR World"
-    },
-    {
-      "title": "Goma residents cling to hope for 2027 amid persistent insecurity",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss",
-      "date": "Fri, 01 Jan 2027 20:41:10 +0000",
+      "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
+      "date": "Sat, 02 Jan 2027 01:30:16 +0000",
       "source": "Al Jazeera"
     },
     {
-      "title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
-      "link": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
-      "date": "Fri, 01 Jan 2027 20:18:34 +0000",
+      "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
+      "date": "Sat, 02 Jan 2027 01:29:08 +0000",
       "source": "Al Jazeera"
     },
     {
-      "title": "Thousands take part in Dutch new year dive into sea",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss",
-      "date": "Fri, 01 Jan 2027 20:00:43 +0000",
+      "title": "California hit by flash floods on New Year’s Day",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
+      "date": "Sat, 02 Jan 2027 01:07:09 +0000",
       "source": "Al Jazeera"
     },
     {
-      "title": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
-      "link": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
-      "date": "Fri, 01 Jan 2027 19:59:05 +0000",
+      "title": "Uganda’s Mount Elgon families fight to keep their land",
+      "link": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
+      "date": "Sat, 02 Jan 2027 00:55:24 +0000",
       "source": "Al Jazeera"
     },
     {
-      "title": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
-      "date": "Fri, 01 Jan 2027 19:23:44 +0000",
+      "title": "Explosions reported in Tel Aviv and Jerusalem",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+      "date": "Sat, 02 Jan 2027 00:24:43 +0000",
       "source": "Al Jazeera"
     },
     {
-      "title": "Venezuelan opposition leader Machado calls for protests demanding elections",
-      "link": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss",
-      "date": "Fri, 01 Jan 2027 19:15:02 +0000",
+      "title": "Iran war live: US, Israel launch air strikes as blasts rock Iran",
+      "link": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+      "date": "Sat, 02 Jan 2027 00:00:00 +0000",
       "source": "Al Jazeera"
     },
     {
-      "title": "What might happen if the global cost of living crisis continues?",
-      "link": "https://www.aljazeera.com/video/inside-story/2027/1/1/what-might-happen-if-the-global-cost-of-living-crisis-continues?traffic_source=rss",
-      "date": "Fri, 01 Jan 2027 18:37:02 +0000",
+      "title": "Trump says US and Israel have resumed strikes on Iran",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+      "date": "Fri, 01 Jan 2027 23:42:40 +0000",
       "source": "Al Jazeera"
     },
     {
-      "title": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
-      "link": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
-      "date": "Fri, 01 Jan 2027 18:19:04 +0000",
+      "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+      "link": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+      "date": "Fri, 01 Jan 2027 23:37:25 +0000",
       "source": "Al Jazeera"
     }
   ]
